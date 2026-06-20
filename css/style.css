@@ -1,0 +1,143 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  height: 100%;
+  font-size: 62.5%;
+}
+
+body {
+  height: 100%;
+  color: hsl(229, 23%, 23%);
+  background-color: hsl(185, 75%, 39%);
+  font-size: 1.8rem;
+  font-weight: 400;
+  font-family: "Kumbh Sans", sans-serif;
+  position: relative;
+  padding: 50px 25px;
+  z-index: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+.background {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.background::before {
+  content: "";
+  width: 100%;
+  height: 100%;
+  background: url("../images/bg-pattern-top.svg") no-repeat top/contain;
+  position: absolute;
+  left: -25%;
+  top: -50%;
+}
+
+.background::after {
+  content: "";
+  width: 50%;
+  height: 50%;
+  background: url("../images/bg-pattern-bottom.svg") no-repeat;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+.card {
+  width: 100%;
+  max-width: 350px;
+  background-color: hsl(0, 100%, 100%);
+  border-radius: 15px;
+}
+
+.card__top {
+  height: 140px;
+  background: url("../images/bg-pattern-card.svg") no-repeat center/cover;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  margin-bottom: 75px;
+  position: relative;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border: 4px solid hsl(0, 100%, 100%);
+  border-radius: 50%;
+  position: absolute;
+  left: calc(50% - 50px);
+  bottom: -50px;
+}
+
+.card__bottom {
+  text-align: center;
+}
+
+.bio {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.name {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.age {
+  color: hsl(227, 10%, 46%);
+}
+
+.city {
+  color: hsl(227, 10%, 46%);
+  font-size: 1.4rem;
+  margin-bottom: 30px;
+}
+
+.stats {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px 45px;
+  border-top: 1px solid hsla(227, 10%, 46%, .3);
+}
+
+.stats__item {
+  line-height: 1.5;
+}
+
+.num {
+  font-weight: 700;
+}
+
+.info {
+  color: hsl(227, 10%, 46%);
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+
+.attribution { 
+  font-size: 1.4rem;
+  text-align: center; 
+}
+
+.attribution a { 
+  color: hsl(229, 23%, 23%);
+}
